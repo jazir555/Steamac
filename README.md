@@ -69,7 +69,7 @@
 3. **File Integration**: Installed apps can create shortcuts on your desktop
 4. **Cleanup Automation**: Pacman hooks ensure removed software doesn't leave orphaned shortcuts
 
-## **User Experience:**
+## **Installation:**
 
 ```bash
 # Installation - Run once:
