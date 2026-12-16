@@ -5,6 +5,8 @@
 - **Proper Icon & Categorization**: Shows up with the correct Pamac icon and metadata
 - **Launch Like Any App**: Click and run - no terminal commands needed
 - **Auto-cleanup**: When you uninstall packages, their shortcuts are automatically removed
+- **Persistent Installations**: When you install packages via Pamac, they stay installed when the OS updates (no necessity to reinstall applications after every OS update)
+
 
 ### 🔄 **Persistent Storage**
 - **Survives Updates**: Your installed packages and configurations persist through SteamOS updates
