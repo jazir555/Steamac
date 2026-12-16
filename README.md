@@ -98,8 +98,6 @@ This gives you the best of both worlds: SteamOS's gaming-optimized stability wit
 
 # Steam-OS-Pamac
 
-## Installation
-
 ### Option 1: Remote install (recommended)
 ```bash
 bash -c "$(curl -sSL https://raw.githubusercontent.com/your-repo/Steam-OS-Pamac/main/SteamOS-Pamac-Installer.sh)"
